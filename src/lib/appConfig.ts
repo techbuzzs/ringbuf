@@ -9,10 +9,11 @@ export const themes = {
 export type Theme = keyof typeof themes;
 
 export const APP_CONFIG = {
-  APP_ID: "starter",
-  APP_SLUG: "focus-planner",
-  APP_NAME: "Focus Planner",
-  APP_SHORT_NAME: "Focus",
-  APP_TAGLINE: "Plan your focus time and breaks in one place.",
-  DEFAULT_THEME: "paper-light" as Theme,
+  APP_ID: "33",
+  APP_SLUG: "ringbuf",
+  APP_NAME: "Lock-Free Ring Buffer Simulator",
+  APP_SHORT_NAME: "RingBuf",
+  APP_TAGLINE: "Step an SPSC ring queue and see how cache-line layout affects modeled coherence costs.",
+  CATEGORY: "dev",
+  DEFAULT_THEME: "terminal-dark" as Theme,
 };
